@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="YogaHub - Connect with yoga instructors, discover classes, and book your next session with ease.">
+    <title>YogaHub - Find Your Yoga Journey</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" aria-label="Main navigation">
+        <div class="container nav-container">
+            <a href="#" class="logo">YogaHub</a>
+            <button class="nav-toggle" aria-label="Toggle navigation menu">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#instructors">For Instructors</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#contact" class="nav-cta">Get Started</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Find Your Perfect Yoga Class</h1>
+                <p class="hero-subtitle">Connect with certified instructors, discover classes that fit your schedule, and book your mat in seconds.</p>
+                <div class="hero-cta">
+                    <a href="#features" class="btn btn-primary">Find Your Class</a>
+                    <a href="#instructors" class="btn btn-secondary">List Your Classes</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-illustration">
+                    <div class="yoga-pose"></div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Class Discovery Section -->
+    <section class="feature-section" id="features" aria-labelledby="discovery-heading">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Discover</span>
+                <h2 id="discovery-heading">Find Classes That Match Your Journey</h2>
+                <p>Browse hundreds of yoga classes filtered by style, level, time, and location. Your perfect class is just a search away.</p>
+            </div>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="feature-icon filter-icon" aria-hidden="true"></div>
+                    <h3>Smart Filters</h3>
+                    <p>Filter by yoga style (Vinyasa, Hatha, Yin), experience level, class duration, and more.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon location-icon" aria-hidden="true"></div>
+                    <h3>Location-Based</h3>
+                    <p>Find studios and instructors near you with integrated location search.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon time-icon" aria-hidden="true"></div>
+                    <h3>Real-Time Availability</h3>
+                    <p>See live class schedules and available spots updated in real-time.</p>
+                </div>
+            </div>
+            <div class="feature-preview">
+                <div class="preview-card discovery-preview">
+                    <div class="preview-header">
+                        <span class="preview-title">Discover Classes</span>
+                    </div>
+                    <div class="preview-filters">
+                        <div class="filter-chip active">All Styles</div>
+                        <div class="filter-chip">Vinyasa</div>
+                        <div class="filter-chip">Hatha</div>
+                        <div class="filter-chip">Yin</div>
+                        <div class="filter-chip">Restorative</div>
+                    </div>
+                    <div class="preview-results">
+                        <div class="class-card-mini">
+                            <span class="class-style">Vinyasa Flow</span>
+                            <span class="class-time">Tomorrow, 9:00 AM</span>
+                        </div>
+                        <div class="class-card-mini">
+                            <span class="class-style">Hatha Basics</span>
+                            <span class="class-time">Wed, 6:30 PM</span>
+                        </div>
+                        <div class="class-card-mini">
+                            <span class="class-style">Yin & Meditation</span>
+                            <span class="class-time">Thu, 7:00 AM</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Easy Booking Section -->
+    <section class="feature-section feature-alt" id="booking" aria-labelledby="booking-heading">
+        <div class="container">
+            <div class="feature-two-col">
+                <div class="feature-content">
+                    <span class="section-tag">Booking</span>
+                    <h2 id="booking-heading">Book Your Mat in One Click</h2>
+                    <p>Our streamlined booking process makes reserving your spot effortless. No complicated forms, no waiting.</p>
+                    <ul class="feature-list">
+                        <li>
+                            <span class="check-icon" aria-hidden="true"></span>
+                            <span>One-click booking with instant confirmation</span>
+                        </li>
+                        <li>
+                            <span class="check-icon" aria-hidden="true"></span>
+                            <span>Automated email and SMS reminders</span>
+                        </li>
+                        <li>
+                            <span class="check-icon" aria-hidden="true"></span>
+                            <span>Easy rescheduling and cancellation</span>
+                        </li>
+                        <li>
+                            <span class="check-icon" aria-hidden="true"></span>
+                            <span>Secure payment processing</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="feature-visual">
+                    <div class="booking-flow">
+                        <div class="flow-step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <span class="step-title">Choose Class</span>
+                                <span class="step-desc">Browse and select</span>
+                            </div>
+                        </div>
+                        <div class="flow-connector"></div>
+                        <div class="flow-step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <span class="step-title">Confirm Spot</span>
+                                <span class="step-desc">One-click book</span>
+                            </div>
+                        </div>
+                        <div class="flow-connector"></div>
+                        <div class="flow-step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <span class="step-title">You're Set!</span>
+                                <span class="step-desc">Instant confirmation</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calendar Integration Section -->
+    <section class="feature-section" id="calendar" aria-labelledby="calendar-heading">
+        <div class="container">
+            <div class="feature-two-col reverse">
+                <div class="feature-content">
+                    <span class="section-tag">Integration</span>
+                    <h2 id="calendar-heading">Sync With Your Favorite Calendar</h2>
+                    <p>Never miss a class again. YogaHub integrates seamlessly with Google Calendar, Apple Calendar, and Outlook.</p>
+                    <div class="calendar-badges">
+                        <span class="calendar-badge google">Google Calendar</span>
+                        <span class="calendar-badge apple">Apple Calendar</span>
+                        <span class="calendar-badge outlook">Outlook</span>
+                    </div>
+                    <p class="feature-note">Automated scheduling updates keep your calendar current with any class changes.</p>
+                </div>
+                <div class="feature-visual">
+                    <div class="calendar-preview">
+                        <div class="calendar-header">
+                            <span class="calendar-month">February 2026</span>
+                        </div>
+                        <div class="calendar-grid">
+                            <div class="calendar-day">Mon</div>
+                            <div class="calendar-day">Tue</div>
+                            <div class="calendar-day">Wed</div>
+                            <div class="calendar-day">Thu</div>
+                            <div class="calendar-day">Fri</div>
+                            <div class="calendar-day">Sat</div>
+                            <div class="calendar-day">Sun</div>
+                            <div class="date-cell"></div>
+                            <div class="date-cell"></div>
+                            <div class="date-cell has-class">
+                                <span class="date">5</span>
+                                <span class="class-dot"></span>
+                            </div>
+                            <div class="date-cell"></div>
+                            <div class="date-cell has-class">
+                                <span class="date">7</span>
+                                <span class="class-dot"></span>
+                            </div>
+                            <div class="date-cell"></div>
+                            <div class="date-cell has-class">
+                                <span class="date">9</span>
+                                <span class="class-dot"></span>
+                            </div>
+                            <div class="date-cell"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- For Instructors Section -->
+    <section class="instructors-section" id="instructors" aria-labelledby="instructors-heading">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">For Instructors</span>
+                <h2 id="instructors-heading">Grow Your Yoga Business</h2>
+                <p>Join thousands of instructors who trust YogaHub to manage their classes, connect with students, and grow their practice.</p>
+            </div>
+            <div class="instructors-grid">
+                <div class="instructor-card">
+                    <div class="instructor-icon manage-icon" aria-hidden="true"></div>
+                    <h3>Class Management</h3>
+                    <p>Easily create, edit, and manage all your classes from one intuitive dashboard.</p>
+                </div>
+                <div class="instructor-card">
+                    <div class="instructor-icon pricing-icon" aria-hidden="true"></div>
+                    <h3>Pricing Control</h3>
+                    <p>Set your own rates for drop-ins, class packs, and monthly memberships.</p>
+                </div>
+                <div class="instructor-card">
+                    <div class="instructor-icon students-icon" aria-hidden="true"></div>
+                    <h3>Student Communication</h3>
+                    <p>Send updates, reminders, and personalized messages to your students.</p>
+                </div>
+                <div class="instructor-card">
+                    <div class="instructor-icon analytics-icon" aria-hidden="true"></div>
+                    <h3>Insights & Analytics</h3>
+                    <p>Track attendance, revenue, and student engagement with detailed reports.</p>
+                </div>
+            </div>
+            <div class="testimonial-block">
+                <blockquote class="testimonial">
+                    <p>"YogaHub transformed how I manage my teaching schedule. I've doubled my class attendance in just three months!"</p>
+                    <cite>
+                        <span class="testimonial-name">Sarah Chen</span>
+                        <span class="testimonial-title">Certified Vinyasa Instructor</span>
+                    </cite>
+                </blockquote>
+            </div>
+            <div class="instructors-cta">
+                <a href="#" class="btn btn-primary btn-large">Join as an Instructor</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Transparency Section -->
+    <section class="pricing-section" id="pricing" aria-labelledby="pricing-heading">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Pricing</span>
+                <h2 id="pricing-heading">Transparent Pricing, Flexible Options</h2>
+                <p>Instructors set their own prices. Browse options that fit your budget and practice frequency.</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <span class="pricing-type">Drop-In</span>
+                        <span class="pricing-price">$15-25</span>
+                        <span class="pricing-period">per class</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>Single class access</li>
+                        <li>No commitment</li>
+                        <li>Try before you commit</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline">Book a Class</a>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="pricing-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <span class="pricing-type">Class Pack</span>
+                        <span class="pricing-price">$120-180</span>
+                        <span class="pricing-period">10 classes</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>Save 15-20% per class</li>
+                        <li>Flexible scheduling</li>
+                        <li>6-month validity</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary">Get Started</a>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <span class="pricing-type">Monthly</span>
+                        <span class="pricing-price">$99-149</span>
+                        <span class="pricing-period">per month</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>Unlimited classes</li>
+                        <li>Best value for regulars</li>
+                        <li>Cancel anytime</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline">Learn More</a>
+                </div>
+            </div>
+            <p class="pricing-note">Prices vary by instructor and location. Browse individual instructor profiles for exact pricing.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">YogaHub</a>
+                    <p>Connecting yoga instructors and students for a healthier, more mindful world.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Follow us on Instagram">
+                            <span class="social-icon instagram" aria-hidden="true"></span>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Follow us on Facebook">
+                            <span class="social-icon facebook" aria-hidden="true"></span>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Follow us on Twitter">
+                            <span class="social-icon twitter" aria-hidden="true"></span>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Platform</h4>
+                    <ul>
+                        <li><a href="#features">Find Classes</a></li>
+                        <li><a href="#instructors">For Instructors</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#">How It Works</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 YogaHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
