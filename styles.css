@@ -1078,7 +1078,9 @@ ul {
 }
 
 .social-icon {
-    font-size: 1.125rem;
+    width: 20px;
+    height: 20px;
+    fill: var(--color-white);
 }
 
 .footer-links h4 {
