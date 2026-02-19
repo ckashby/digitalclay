@@ -190,10 +190,27 @@ ul {
 
 .hamburger::before {
     top: -7px;
+    transition: transform var(--transition-fast), top var(--transition-fast);
 }
 
 .hamburger::after {
     top: 7px;
+    transition: transform var(--transition-fast), top var(--transition-fast);
+}
+
+/* Hamburger to X animation when active */
+.nav-toggle.active .hamburger {
+    background-color: transparent;
+}
+
+.nav-toggle.active .hamburger::before {
+    top: 0;
+    transform: rotate(45deg);
+}
+
+.nav-toggle.active .hamburger::after {
+    top: 0;
+    transform: rotate(-45deg);
 }
 
 /* ===================================

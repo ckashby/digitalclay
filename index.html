@@ -1,21 +1,24 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="YogaHub - Connect with yoga instructors, discover classes, and book your next session with ease.">
+    <meta name="description"
+        content="YogaHub - Connect with yoga instructors, discover classes, and book your next session with ease.">
     <title>YogaHub - Find Your Yoga Journey</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
+
 <body>
     <!-- Navigation -->
     <nav class="navbar" aria-label="Main navigation">
         <div class="container nav-container">
             <a href="#" class="logo">YogaHub</a>
-            <button class="nav-toggle" aria-label="Toggle navigation menu">
+            <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
                 <span class="hamburger"></span>
             </button>
             <ul class="nav-menu">
@@ -32,7 +35,8 @@
         <div class="container hero-container">
             <div class="hero-content">
                 <h1 class="hero-title">Find Your Perfect Yoga Class</h1>
-                <p class="hero-subtitle">Connect with certified instructors, discover classes that fit your schedule, and book your mat in seconds.</p>
+                <p class="hero-subtitle">Connect with certified instructors, discover classes that fit your schedule,
+                    and book your mat in seconds.</p>
                 <div class="hero-cta">
                     <a href="#features" class="btn btn-primary">Find Your Class</a>
                     <a href="#instructors" class="btn btn-secondary">List Your Classes</a>
@@ -52,7 +56,8 @@
             <div class="section-header">
                 <span class="section-tag">Discover</span>
                 <h2 id="discovery-heading">Find Classes That Match Your Journey</h2>
-                <p>Browse hundreds of yoga classes filtered by style, level, time, and location. Your perfect class is just a search away.</p>
+                <p>Browse hundreds of yoga classes filtered by style, level, time, and location. Your perfect class is
+                    just a search away.</p>
             </div>
             <div class="feature-grid">
                 <div class="feature-card">
@@ -109,7 +114,8 @@
                 <div class="feature-content">
                     <span class="section-tag">Booking</span>
                     <h2 id="booking-heading">Book Your Mat in One Click</h2>
-                    <p>Our streamlined booking process makes reserving your spot effortless. No complicated forms, no waiting.</p>
+                    <p>Our streamlined booking process makes reserving your spot effortless. No complicated forms, no
+                        waiting.</p>
                     <ul class="feature-list">
                         <li>
                             <span class="check-icon" aria-hidden="true"></span>
@@ -167,13 +173,15 @@
                 <div class="feature-content">
                     <span class="section-tag">Integration</span>
                     <h2 id="calendar-heading">Sync With Your Favorite Calendar</h2>
-                    <p>Never miss a class again. YogaHub integrates seamlessly with Google Calendar, Apple Calendar, and Outlook.</p>
+                    <p>Never miss a class again. YogaHub integrates seamlessly with Google Calendar, Apple Calendar, and
+                        Outlook.</p>
                     <div class="calendar-badges">
                         <span class="calendar-badge google">Google Calendar</span>
                         <span class="calendar-badge apple">Apple Calendar</span>
                         <span class="calendar-badge outlook">Outlook</span>
                     </div>
-                    <p class="feature-note">Automated scheduling updates keep your calendar current with any class changes.</p>
+                    <p class="feature-note">Automated scheduling updates keep your calendar current with any class
+                        changes.</p>
                 </div>
                 <div class="feature-visual">
                     <div class="calendar-preview">
@@ -218,7 +226,8 @@
             <div class="section-header">
                 <span class="section-tag">For Instructors</span>
                 <h2 id="instructors-heading">Grow Your Yoga Business</h2>
-                <p>Join thousands of instructors who trust YogaHub to manage their classes, connect with students, and grow their practice.</p>
+                <p>Join thousands of instructors who trust YogaHub to manage their classes, connect with students, and
+                    grow their practice.</p>
             </div>
             <div class="instructors-grid">
                 <div class="instructor-card">
@@ -244,7 +253,8 @@
             </div>
             <div class="testimonial-block">
                 <blockquote class="testimonial">
-                    <p>"YogaHub transformed how I manage my teaching schedule. I've doubled my class attendance in just three months!"</p>
+                    <p>"YogaHub transformed how I manage my teaching schedule. I've doubled my class attendance in just
+                        three months!"</p>
                     <cite>
                         <span class="testimonial-name">Sarah Chen</span>
                         <span class="testimonial-title">Certified Vinyasa Instructor</span>
@@ -307,7 +317,8 @@
                     <a href="#" class="btn btn-outline">Learn More</a>
                 </div>
             </div>
-            <p class="pricing-note">Prices vary by instructor and location. Browse individual instructor profiles for exact pricing.</p>
+            <p class="pricing-note">Prices vary by instructor and location. Browse individual instructor profiles for
+                exact pricing.</p>
         </div>
     </section>
 
@@ -363,5 +374,56 @@
             </div>
         </div>
     </footer>
+
+    <script>
+        // Hamburger Menu Toggle Functionality
+        document.addEventListener('DOMContentLoaded', function () {
+            const navToggle = document.querySelector('.nav-toggle');
+            const navMenu = document.querySelector('.nav-menu');
+            const navLinks = document.querySelectorAll('.nav-menu a');
+
+            // Toggle menu on hamburger click
+            navToggle.addEventListener('click', function () {
+                toggleMenu();
+            });
+
+            // Close menu when clicking on a nav link
+            navLinks.forEach(function (link) {
+                link.addEventListener('click', function () {
+                    closeMenu();
+                });
+            });
+
+            // Close menu when clicking outside
+            document.addEventListener('click', function (event) {
+                const isClickInsideNav = navToggle.contains(event.target) || navMenu.contains(event.target);
+
+                if (!isClickInsideNav && navMenu.classList.contains('active')) {
+                    closeMenu();
+                }
+            });
+
+            // Close menu on escape key
+            document.addEventListener('keydown', function (event) {
+                if (event.key === 'Escape' && navMenu.classList.contains('active')) {
+                    closeMenu();
+                    navToggle.focus();
+                }
+            });
+
+            function toggleMenu() {
+                const isOpen = navMenu.classList.toggle('active');
+                navToggle.classList.toggle('active');
+                navToggle.setAttribute('aria-expanded', isOpen);
+            }
+
+            function closeMenu() {
+                navMenu.classList.remove('active');
+                navToggle.classList.remove('active');
+                navToggle.setAttribute('aria-expanded', 'false');
+            }
+        });
+    </script>
 </body>
+
 </html>
