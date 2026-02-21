@@ -1,0 +1,13 @@
+{
+  "extends": ["html-validate:recommended"],
+  "rules": {
+    "no-inline-style": "warn",
+    "element-permitted-content": "error",
+    "element-required-attributes": "error",
+    "no-deprecated-attr": "error",
+    "attr-quotes": "error",
+    "doctype-html": "error",
+    "no-missing-references": "error",
+    "prefer-native-element": "warn"
+  }
+}

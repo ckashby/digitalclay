@@ -1,0 +1,40 @@
+{
+  "name": "digitalclay",
+  "version": "1.0.0",
+  "description": "YogaHub Landing Page - Connect with yoga instructors, discover classes, and book your next session",
+  "main": "index.html",
+  "scripts": {
+    "test": "npm run test:html && npm run test:css",
+    "test:html": "html-validate index.html",
+    "test:css": "stylelint styles.css",
+    "test:a11y": "pa11y https://ckashby.github.io/digitalclay/",
+    "lint:fix": "stylelint styles.css --fix",
+    "prepare": "husky"
+  },
+  "lint-staged": {
+    "*.html": [
+      "html-validate"
+    ],
+    "*.css": [
+      "stylelint"
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ckashby/digitalclay.git"
+  },
+  "keywords": [
+    "yoga",
+    "landing-page",
+    "static-site"
+  ],
+  "author": "ckashby",
+  "license": "MIT",
+  "devDependencies": {
+    "html-validate": "^8.0.0",
+    "husky": "^9.0.0",
+    "lint-staged": "^15.0.0",
+    "stylelint": "^16.0.0",
+    "stylelint-config-standard": "^36.0.0"
+  }
+}

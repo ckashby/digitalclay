@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# npm
+npm-debug.log*
+package-lock.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build outputs
+dist/
+build/
+
+# Lighthouse reports
+.lighthouseci/
+reports/
+
+# Test results
+test-results/
+backstop_data/
